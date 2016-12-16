@@ -13,13 +13,10 @@ public SpriteRenderer (GameObject go, TextureRegion texture) {}
 ```
 ##Bodies
 Bodies listen for collisions and add the game object to the physics engine (Box2D).
-2 types of bodies : BoxBody and CircleBody
+2 types of bodies : BoxBody and CircleBody. If isSensor = true, the body will not act as a physical object but will detect collisions (useful for detectors).
 ```java
-public BoxBody(GameObject go, float width, float height, BodyDef.BodyType bodyType) {}
-public CircleBody(GameObject go, float radius, BodyDef.BodyType bodyType) {}
-//Those constructors works only if the gameobject has a sprite renderer
-public BoxBody(GameObject go, BodyDef.BodyType bodyType) {}
-public CircleBody(GameObject go, BodyDef.BodyType bodyType) {}
+public BoxBody(GameObject go, float width, float height, BodyDef.BodyType bodyType, boolean isSensor) {}
+public CircleBody(GameObject go, float radius, BodyDef.BodyType bodyType, boolean isSensor) {}
 ```
 ##Animation manager
 Animation manager will contain all animations that the game object require. The game object must have a sprite renderer to use the animation manager. Exemple :
