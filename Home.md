@@ -80,3 +80,19 @@ You can handle collisions between Bodies :
             }
         });
 ```
+### Import map
+You can draw a map with any drawing soft. Next : 
+```java
+//The second argument is the tile width and height
+MapReader.parse(Gdx.files.internal("level.png"), 64, new MapInterface() {
+            //This function will be called on any none-transparent pixel of the map image
+            public void onPixel(Color color, float x, float y) {
+                if (color.r == 0f && color.g == 0f && color.b == 0f) {
+                    add(new Wall(new Transform(new Vector2(x, y)), 64, 64));
+                }
+                if (color.r == 1f && color.g == 1f && color.b == 0f) {
+                    add(new Coin(new Transform(new Vector2(x, y))));
+                }
+            }
+        });
+```
