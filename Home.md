@@ -4,6 +4,7 @@ Once you've set up you're project with the game engine, you can create a game : 
 
 Next, you can add game objects. Game objects has components such as SpriteRenderer, Bodies, Lights...
 [Game objects documentation](https://github.com/t0mm4rx/GameEngine-v.2/wiki/Game-objects)
+[Components documentation](https://github.com/t0mm4rx/GameEngine-v.2/wiki/Game-objects)
 ## Useful things
 ### Debug mode
 A debug mode is available. To enable it, set Game.debugging to true. You can log informations in the left-upper corner with the Game.debug(int line, String message) method. Debug mode will show the Box2D bodies (usefull to check the colliders). Exemple (in a screen) :
