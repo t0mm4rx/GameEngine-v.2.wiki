@@ -14,13 +14,33 @@ In a screen's show method :
 You can also create a class that will extends AbstractGameObject.
 ```java
 public class Player extends AbstractGameObject {
+
+    BoxBody body;
+
     public Player(Transform transform) {
         super(transform);
-        addComponent(new SpriteRenderer(this, Gdx.files.internal("badlogic.png")));
+        addComponent(new SpriteRenderer(this, Gdx.files.internal("badlogic.jpg"));
+        body = new BoxBody(this, BodyDef.BodyType.DynamicBody);
+        addComponent(body);
     }
 
     protected void update(float delta) {
-        //Make update stuffs here
+
+        Game.debug(3, "Velx : " + body.getBody().getLinearVelocity().x);
+        Game.debug(4, "Vely : " + body.getBody().getLinearVelocity().y);
+
+        if (Gdx.input.isKeyPressed(Input.Keys.RIGHT)) {
+            body.getBody().setLinearVelocity(new Vector2(200, body.getBody().getLinearVelocity().y));
+        }
+
+        if (Gdx.input.isKeyPressed(Input.Keys.LEFT)) {
+            body.getBody().setLinearVelocity(new Vector2(-200, body.getBody().getLinearVelocity().y));
+        }
+
+        if (Gdx.input.isKeyPressed(Input.Keys.UP)) {
+            body.getBody().setLinearVelocity(new Vector2(body.getBody().getLinearVelocity().x, 200));
+        }
+
     }
 }
 ```
