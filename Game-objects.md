@@ -7,7 +7,20 @@ In a screen's show method :
         background.addComponent(new SpriteRenderer(background, Gdx.files.internal("background.jpg")));
         //Getting this component and tell it to fit 100% of height
         background.getSpriteRenderer().scaleHeight(100);
-        //Adding the game object to the screen. addInHUD(GameObject) adds the game object in the HUD, so it will not follow camera movements. Just add(GameObject) to normaly add a game object
-        addInHUD(background);
+        //Adding the game object to the screen.
+        add(background);
 ```
 # Create a complex object
+You can also create a class that will extends AbstractGameObject.
+```java
+public class Player extends AbstractGameObject {
+    public Player(Transform transform) {
+        super(transform);
+        addComponent(new SpriteRenderer(this, Gdx.files.internal("badlogic.png")));
+    }
+
+    protected void update(float delta) {
+        //Make update stuffs here
+    }
+}
+```
