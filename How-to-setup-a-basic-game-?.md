@@ -1,5 +1,5 @@
 The basic game code is :
-`
+```java
 package fr.tommarx.gameenginetest;
 
 import fr.tommarx.gameengine.Game.Game;
@@ -10,9 +10,9 @@ public class GameClass extends Game {
         setScreen(new TestScreen(this));
     }
 }
-`
+```
 And the screen code :
-`
+```java
 package fr.tommarx.gameenginetest;
 
 import fr.tommarx.gameengine.Game.Game;
@@ -33,4 +33,4 @@ public class TestScreen extends Screen{
     }
 
 }
-`
+```
