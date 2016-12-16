@@ -25,9 +25,9 @@ public class Player extends AbstractGameObject {
     }
 
     protected void update(float delta) {
-
-        Game.debug(3, "Velx : " + body.getBody().getLinearVelocity().x);
-        Game.debug(4, "Vely : " + body.getBody().getLinearVelocity().y);
+        //Debug values on the screen if Game.debugging == true
+        Game.debug(1, "Velx : " + body.getBody().getLinearVelocity().x);
+        Game.debug(2, "Vely : " + body.getBody().getLinearVelocity().y);
 
         if (Gdx.input.isKeyPressed(Input.Keys.RIGHT)) {
             body.getBody().setLinearVelocity(new Vector2(200, body.getBody().getLinearVelocity().y));
