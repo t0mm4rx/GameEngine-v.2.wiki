@@ -67,3 +67,16 @@ Screen have an rayHandler object, wich can be activate with the method areLights
 ```
 ### Fade screen
 You can call fadeIn(float duration) et fadeOut(float duration) in a screen for smooth transitions.
+### Collision detection
+You can handle collisions between Bodies : 
+```java
+        new CollisionsManager(new CollisionsListener() {
+            public void collisionEnter(AbstractGameObject a, AbstractGameObject b, Contact contact) {
+                System.out.println("Col starts");
+            }
+
+            public void collisionEnd(AbstractGameObject a, AbstractGameObject b, Contact contact) {
+                System.out.println("Col ends");
+            }
+        });
+```
