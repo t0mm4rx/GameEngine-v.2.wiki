@@ -18,19 +18,12 @@ package fr.tommarx.gameenginetest;
 import fr.tommarx.gameengine.Game.Game;
 import fr.tommarx.gameengine.Game.Screen;
 
-public class TestScreen extends Screen{
-
+public class TestScreen extends Screen {
     public TestScreen(Game game) {
         super(game);
     }
 
-    public void show() {
-
-    }
-
-    public void update() {
-
-    }
-
+    public void show() {}
+    public void update() {}
 }
 ```
