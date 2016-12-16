@@ -65,3 +65,5 @@ Screen have an rayHandler object, wich can be activate with the method areLights
     areLightsEnabled(true);
     getRayHandler().setAmbientLight(1f, 1f, 1f, .03f);
 ```
+### Fade screen
+You can call fadeIn(float duration) et fadeOut(float duration) in a screen for smooth transitions.
