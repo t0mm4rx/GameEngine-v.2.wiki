@@ -1,24 +1,24 @@
 # Components
-##Transform
+## Transform
 The default component. Do nothing but contains location, scale and rotation. If you want to move, rotate or scale your gameobject, you need call Transform functions.
 ```java
 public Transform (Vector2 position, Vector2 scale, float rotation) {}
 public Transform (Vector2 position) {}
 public Transform () {}
 ```
-##Sprite renderer
+## Sprite renderer
 Sprite renderer is the component that display image.
 ```java
 public SpriteRenderer (GameObject go, TextureRegion texture) {}
 ```
-##Bodies
+## Bodies
 Bodies listen for collisions and add the game object to the physics engine (Box2D).
 2 types of bodies : BoxBody and CircleBody. If isSensor = true, the body will not act as a physical object but will detect collisions (useful for detectors).
 ```java
 public BoxBody(GameObject go, float width, float height, BodyDef.BodyType bodyType, boolean isSensor) {}
 public CircleBody(GameObject go, float radius, BodyDef.BodyType bodyType, boolean isSensor) {}
 ```
-##Animation manager
+## Animation manager
 Animation manager will contain all animations that the game object require. The game object must have a sprite renderer to use the animation manager. Exemple :
 ```java
         //In a game object extending class
@@ -41,23 +41,23 @@ Animation manager will contain all animations that the game object require. The 
         //Set the current animation to null
         animManager.setCurrentAnimation(-1);
 ```
-##Text
+## Text
 Text displays text with BitmapFont.
 ```java
 public Text(GameObject go, String text, Color color) {}
 public Text(GameObject go, FileHandle fontFile, String text, Color color) {}
 ```
-##Box renderer
+## Box renderer
 A box renderer simply draw a rectangle of a given color :
 ```java
 public BoxRenderer(GameObject go, float width, float height, Color color) {}
 ```
-##Point light
+## Point light
 A light that difuses all around it.
 ```java
 public PointLight(GameObject go, int power, int length, Color color, RayHandler rayHandler) {}
 ```
-##Cone light
+## Cone light
 A light that diffuse in a cone shape (usefull for lamp) :
 ```java
 public ConeLight(GameObject go, int power, int length, Color color, RayHandler rayHandler, float angle) {}
