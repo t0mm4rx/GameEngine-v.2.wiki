@@ -19,6 +19,13 @@ A debug mode is available. To enable it, set Game.debugging to true. You can log
             }
         }
 ```
+### Keyboard
+You can check if a key is pressed with :
+```java
+if (Keys.isKeyPressed(19))
+    System.out.println("Up !");
+```
+Keycodes are [here](https://libgdx.badlogicgames.com/nightlies/docs/api/com/badlogic/gdx/Input.Keys.html).
 ### Layouts
 Layouts can be used to render game objects by priority. Exemple :
 ```java
