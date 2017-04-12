@@ -63,3 +63,5 @@ A light that diffuse in a cone shape (usefull for lamp) :
 ```java
 public ConeLight(GameObject go, int power, int length, Color color, RayHandler rayHandler, float angle) {}
 ```
+## Particle Manager
+You can make a particle effect with the particle manager component :
